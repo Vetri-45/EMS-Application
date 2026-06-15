@@ -13,7 +13,7 @@ import java.util.List;
 
 @RestController
 @AllArgsConstructor
-@RequestMapping("/api")
+
 @CrossOrigin(origins = "http://localhost:5173")
 public class EmployeeController {
 
@@ -23,7 +23,7 @@ public class EmployeeController {
 
     @PostMapping("/employees")
     public ResponseEntity<Employee> createEmployee(@RequestBody Employee employee){
-        return new ResponseEntity<>(employeeService.createEmployee(employee),HttpStatus.CREATED);
+        return new  ResponseEntity<>(employeeService.createEmployee(employee),HttpStatus.CREATED);
     }
 
     @GetMapping("/employees")
